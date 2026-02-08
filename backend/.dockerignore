@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyx
+*.so
+*.pyd
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables (but keep requirements.txt for build)
+.env
+.env.local
+.env.production
+.env.development
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+docs/
+*.md
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+noxfile.py
+
+# Database
+*.db
+*.db-journal
+todo_app.db
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Backup files
+*~
+*.bak
+*.tmp
+
+# Cache directories
+.node_modules/
+.yarn/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency lock files (we only need requirements.txt for Docker build)
+uv.lock

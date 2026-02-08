@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: backend
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.14
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.128.0
+Requires-Dist: psycopg2>=2.9.11
+Requires-Dist: pydantic>=2.12.5
+Requires-Dist: python-dotenv>=1.2.1
+Requires-Dist: sqlmodel>=0.0.31
+Requires-Dist: uuid>=1.30
+Requires-Dist: openai>=1.57.4
+Requires-Dist: python-multipart>=0.0.20
+Requires-Dist: slowapi>=0.1.9
+Requires-Dist: bcrypt>=4.0.1
+Requires-Dist: uvicorn[standard]>=0.34.0

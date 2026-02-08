@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch --all --prune)",
+      "Bash(.specify/scripts/bash/create-new-feature.sh --json \"   # Phase 1 Spec\n\n## Features:\n1. Add Task: User nayi task add kare.\n2. Delete Task: Task list me se task delete kare.\n3. Update Task: Existing task update kare.\n4. View Task List: Saare tasks display ho.\n5. Mark as Complete: Task complete/incomplete toggle kare.\n\n## Constraints:\n- In-memory storage only \\(no database yet\\)\n- Console input/output only\n- No manual code writing; Claude Code se generate karwana hai\n\n## Input/Output Examples:\n\n**Add Task:**\nInput: \"\"Add task Buy groceries\"\"\nOutput: \"\"Task added successfully.\"\"\n\n**View Task List:**\nOutput: \n1. Buy groceries [Incomplete]\" --number 1 --short-name \"todo-app-core\")",
+      "Bash(.specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(.specify/scripts/bash/update-agent-context.sh claude)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json --require-tasks --include-tasks)",
+      "Bash(.specify/scripts/bash/create-phr.sh --title \"implement-todo-fullstack\" --stage general --feature \"002-todo-fullstack\" --json)"
+    ]
+  }
+}
